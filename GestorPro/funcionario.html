@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu painel | GestorPro</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700&display=swap">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <aside class="sidebar" id="sidebar"></aside>
+
+    <main class="principal">
+        <header class="topo" id="topo"></header>
+
+        <section class="conteudo">
+            <div class="cabecalho-pagina">
+                <h1 id="boas-vindas">Bem-vindo(a) 👋</h1>
+                <p id="info-usuario"></p>
+            </div>
+
+            <!-- Indicadores do funcionário -->
+            <div class="grade-cards" id="indicadores"></div>
+
+            <!-- Atalhos para o que o funcionário pode fazer -->
+            <div class="atalhos">
+                <a href="solicitar.html" class="atalho destaque">
+                    <i class="fa-solid fa-paper-plane"></i>
+                    <div>Solicitar manutenção<small>Relate um problema</small></div>
+                </a>
+                <a href="equipamentos.html" class="atalho">
+                    <i class="fa-solid fa-industry"></i>
+                    <div>Equipamentos<small>Consultar máquinas</small></div>
+                </a>
+                <a href="minhas-solicitacoes.html" class="atalho">
+                    <i class="fa-solid fa-list-check"></i>
+                    <div>Minhas solicitações<small>Acompanhar andamento</small></div>
+                </a>
+            </div>
+
+            <div class="grade-duas">
+                <div class="painel">
+                    <div class="painel-topo">
+                        <h2>Minhas últimas solicitações</h2>
+                        <a href="minhas-solicitacoes.html">Ver todas</a>
+                    </div>
+                    <p class="legenda-titulo">Situação de cada pedido</p>
+                    <div id="ultimas-solicitacoes"></div>
+                </div>
+
+                <div class="painel">
+                    <div class="painel-topo">
+                        <h2>Últimas notificações</h2>
+                        <a href="notificacoes.html">Ver todas</a>
+                    </div>
+                    <p class="legenda-titulo">Avisos sobre os seus pedidos</p>
+                    <ul class="lista-atividades" id="ultimas-notificacoes"></ul>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="js/dados.js"></script>
+    <script src="js/auth.js"></script>
+    <script src="js/layout.js"></script>
+    <script src="js/funcionario.js"></script>
+</body>
+
+</html>

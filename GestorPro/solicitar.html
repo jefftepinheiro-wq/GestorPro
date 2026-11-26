@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Solicitar manutenção | GestorPro</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700&display=swap">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <aside class="sidebar" id="sidebar"></aside>
+
+    <main class="principal">
+        <header class="topo" id="topo"></header>
+
+        <section class="conteudo">
+            <div class="cabecalho-pagina">
+                <h1>Solicitar manutenção</h1>
+                <p>Encontrou um problema em uma máquina? Conte para a equipe responsável.</p>
+            </div>
+
+            <div class="painel formulario-solicitacao">
+                <form id="form-solicitacao" novalidate>
+                    <div class="form-grade">
+                        <div class="campo col-2"><label for="f-equip">Equipamento *</label>
+                            <select id="f-equip"></select>
+                        </div>
+                        <div class="campo col-2"><label for="f-problema">Descrição do problema *</label>
+                            <textarea id="f-problema"
+                                placeholder="Explique o que está acontecendo (mínimo de 10 caracteres)"></textarea>
+                        </div>
+                        <div class="campo"><label for="f-urgencia">Nível de urgência</label>
+                            <select id="f-urgencia">
+                                <option value="baixa">Baixa — pode esperar</option>
+                                <option value="media" selected>Média — atrapalha o trabalho</option>
+                                <option value="alta">Alta — afeta a produção</option>
+                                <option value="critica">Crítica — risco ou máquina parada</option>
+                            </select>
+                        </div>
+                        <div class="campo"><label for="f-data">Data da ocorrência *</label>
+                            <input type="date" id="f-data">
+                        </div>
+                        <div class="campo col-2"><label for="f-obs">Observações</label>
+                            <textarea id="f-obs" placeholder="Opcional: quando começou, o que já tentou..."></textarea>
+                        </div>
+                    </div>
+                    <div class="modal-acoes">
+                        <a href="funcionario.html" class="btn btn-ghost">Cancelar</a>
+                        <button type="submit" class="btn btn-primary"><i class="fa-solid fa-paper-plane"></i> Enviar
+                            solicitação</button>
+                    </div>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <script src="js/dados.js"></script>
+    <script src="js/auth.js"></script>
+    <script src="js/layout.js"></script>
+    <script src="js/regras.js"></script>
+    <script src="js/solicitar.js"></script>
+</body>
+
+</html>

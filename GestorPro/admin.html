@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard | GestorPro</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700&display=swap">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- O menu e o topo são montados pelo js/layout.js -->
+    <aside class="sidebar" id="sidebar"></aside>
+
+    <main class="principal">
+        <header class="topo" id="topo"></header>
+
+        <section class="conteudo">
+            <div class="cabecalho-pagina">
+                <h1 id="boas-vindas">Olá 👋</h1>
+                <p id="data-hoje"></p>
+            </div>
+
+            <!-- 8 indicadores -->
+            <div class="grade-cards" id="indicadores"></div>
+
+            <!-- 3 gráficos -->
+            <div class="grade-graficos">
+                <div class="painel">
+                    <h2>Manutenções por mês</h2>
+                    <p class="legenda-titulo">Últimos 6 meses</p>
+                    <div class="barras" id="grafico-meses"></div>
+                </div>
+                <div class="painel">
+                    <h2>Situação dos equipamentos</h2>
+                    <p class="legenda-titulo">Distribuição atual</p>
+                    <div id="grafico-situacao"></div>
+                </div>
+                <div class="painel">
+                    <h2>Preventivas x corretivas</h2>
+                    <p class="legenda-titulo">Todas as manutenções</p>
+                    <div id="grafico-tipos"></div>
+                </div>
+            </div>
+
+            <!-- Atividades recentes -->
+            <div class="painel">
+                <h2>Atividades recentes</h2>
+                <p class="legenda-titulo">Últimas ações realizadas no sistema</p>
+                <ul class="lista-atividades" id="atividades"></ul>
+            </div>
+        </section>
+    </main>
+
+    <!-- Ordem importa: dados -> auth -> layout -> script da página -->
+    <script src="js/dados.js"></script>
+    <script src="js/auth.js"></script>
+    <script src="js/layout.js"></script>
+    <script src="js/regras.js"></script>
+    <script src="js/admin.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Entrar | GestorPro</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700&display=swap">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <div class="login-pagina">
+
+        <!-- Lado esquerdo: apresentação -->
+        <section class="login-marca">
+            <div class="marca-logo">
+                <div class="logo-icone"><i class="fa-solid fa-gears"></i></div>
+                GestorPro
+            </div>
+
+            <div class="marca-texto">
+                <h1>Cada máquina no seu lugar. Cada manutenção no prazo.</h1>
+                <p>Centralize equipamentos, funcionários e manutenções em uma única plataforma e facilite a
+                    comunicação entre administradores e equipe.</p>
+                <ul class="marca-lista">
+                    <li><i class="fa-solid fa-industry"></i> Controle de máquinas e equipamentos</li>
+                    <li><i class="fa-solid fa-screwdriver-wrench"></i> Manutenções preventivas e corretivas</li>
+                    <li><i class="fa-solid fa-bell"></i> Solicitações e notificações em tempo real</li>
+                </ul>
+            </div>
+
+            <div class="marca-rodape">Projeto de TCC · Sistemas da Informação</div>
+        </section>
+
+        <!-- Lado direito: formulário -->
+        <section class="login-lado">
+            <div class="login-caixa">
+                <h2>Entrar no GestorPro</h2>
+                <p class="sub">Escolha o tipo de acesso e informe suas credenciais.</p>
+
+                <form id="form-login" class="login-form" novalidate>
+                    <div class="tipo-acesso" role="group" aria-label="Tipo de acesso">
+                        <button type="button" class="ativo" data-tipo="admin"><i class="fa-solid fa-user-shield"></i>
+                            Administrador</button>
+                        <button type="button" data-tipo="funcionario"><i class="fa-solid fa-user"></i>
+                            Funcionário</button>
+                    </div>
+
+                    <div class="alerta-erro" id="alerta-erro" role="alert">
+                        <i class="fa-solid fa-circle-exclamation"></i><span id="alerta-texto"></span>
+                    </div>
+
+                    <div class="campo" id="campo-email">
+                        <label for="email">E-mail</label>
+                        <input type="email" id="email" placeholder="seu@email.com" autocomplete="username">
+                        <span class="erro-campo" id="erro-email"></span>
+                    </div>
+
+                    <div class="campo" id="campo-senha">
+                        <label for="senha">Senha</label>
+                        <div class="campo-senha">
+                            <input type="password" id="senha" placeholder="Sua senha" autocomplete="current-password">
+                            <button type="button" id="btn-olho" aria-label="Mostrar senha"><i
+                                    class="fa-solid fa-eye"></i></button>
+                        </div>
+                        <span class="erro-campo" id="erro-senha"></span>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary btn-block">
+                        <i class="fa-solid fa-right-to-bracket"></i> Entrar
+                    </button>
+                </form>
+
+                <details class="demo">
+                    <summary><i class="fa-solid fa-circle-info"></i> Contas de demonstração</summary>
+                    <div class="demo-contas">
+                        <button type="button" data-demo="admin" data-email="admin@gestorpro.com" data-senha="admin123">
+                            <span>Administrador</span><small>admin@gestorpro.com</small>
+                        </button>
+                        <button type="button" data-demo="funcionario" data-email="funcionario@gestorpro.com"
+                            data-senha="func123">
+                            <span>Funcionário</span><small>funcionario@gestorpro.com</small>
+                        </button>
+                    </div>
+                    <p class="aviso-demo">Clique em uma conta para preencher o formulário. O controle de acesso é
+                        demonstrativo e não representa uma solução de segurança empresarial real.</p>
+                </details>
+            </div>
+        </section>
+    </div>
+
+    <script src="js/dados.js"></script>
+    <script src="js/auth.js"></script>
+    <script src="js/login.js"></script>
+</body>
+
+</html>

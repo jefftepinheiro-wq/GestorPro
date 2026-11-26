@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu perfil | GestorPro</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700&display=swap">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <aside class="sidebar" id="sidebar"></aside>
+
+    <main class="principal">
+        <header class="topo" id="topo"></header>
+
+        <section class="conteudo">
+            <div class="cabecalho-pagina">
+                <h1>Meu perfil</h1>
+                <p>Veja seus dados e atualize as informações pessoais básicas.</p>
+            </div>
+
+            <div class="painel perfil-topo">
+                <div class="avatar avatar-grande" id="perfil-avatar"></div>
+                <div>
+                    <h2 id="perfil-nome"></h2>
+                    <p id="perfil-resumo"></p>
+                    <span id="perfil-etiqueta"></span>
+                </div>
+            </div>
+
+            <div class="grade-perfil">
+                <div class="painel">
+                    <h2 style="margin-bottom:16px">Informações pessoais</h2>
+                    <form id="form-perfil" novalidate>
+                        <div class="form-grade">
+                            <div class="campo col-2"><label for="p-nome">Nome completo</label><input id="p-nome"></div>
+                            <div class="campo col-2"><label for="p-tel">Telefone</label><input id="p-tel"
+                                    placeholder="(00) 00000-0000"></div>
+                            <div class="campo"><label for="p-email">E-mail</label><input id="p-email" disabled></div>
+                            <div class="campo"><label for="p-cargo">Cargo</label><input id="p-cargo" disabled></div>
+                            <div class="campo"><label for="p-setor">Setor</label><input id="p-setor" disabled></div>
+                            <div class="campo"><label for="p-acesso">Tipo de acesso</label><input id="p-acesso"
+                                    disabled></div>
+                            <p class="dica-campo col-2">E-mail, cargo, setor e tipo de acesso são alterados por um
+                                administrador na página Funcionários.</p>
+                        </div>
+                        <div class="modal-acoes"><button type="submit" class="btn btn-primary"><i
+                                    class="fa-solid fa-floppy-disk"></i> Salvar alterações</button></div>
+                    </form>
+                </div>
+
+                <div class="painel">
+                    <h2 style="margin-bottom:16px">Alterar senha</h2>
+                    <form id="form-senha" novalidate>
+                        <div class="form-grade">
+                            <div class="campo col-2"><label for="s-atual">Senha atual</label><input type="password"
+                                    id="s-atual" autocomplete="current-password"></div>
+                            <div class="campo col-2"><label for="s-nova">Nova senha</label><input type="password"
+                                    id="s-nova" autocomplete="new-password"></div>
+                            <div class="campo col-2"><label for="s-confirma">Confirmar nova senha</label><input
+                                    type="password" id="s-confirma" autocomplete="new-password"></div>
+                        </div>
+                        <div class="modal-acoes"><button type="submit" class="btn btn-primary"><i
+                                    class="fa-solid fa-key"></i> Alterar senha</button></div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="js/dados.js"></script>
+    <script src="js/auth.js"></script>
+    <script src="js/layout.js"></script>
+    <script src="js/perfil.js"></script>
+</body>
+
+</html>

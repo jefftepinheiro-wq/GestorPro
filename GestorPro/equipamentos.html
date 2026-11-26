@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Equipamentos | GestorPro</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700&display=swap">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <aside class="sidebar" id="sidebar"></aside>
+
+    <main class="principal">
+        <header class="topo" id="topo"></header>
+
+        <section class="conteudo">
+            <div class="cabecalho-pagina"
+                style="display:flex;justify-content:space-between;align-items:flex-start;gap:16px;flex-wrap:wrap">
+                <div>
+                    <h1>Máquinas e equipamentos</h1>
+                    <p>Cadastro, situação e histórico de manutenção de cada equipamento.</p>
+                </div>
+                <button class="btn btn-primary" id="btn-novo"><i class="fa-solid fa-plus"></i> Novo equipamento</button>
+            </div>
+
+            <!-- Busca e filtros -->
+            <div class="barra-ferramentas">
+                <div class="busca">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <input type="text" id="busca" placeholder="Pesquisar por nome ou código...">
+                </div>
+                <select class="filtro" id="filtro-setor" aria-label="Filtrar por setor"></select>
+                <select class="filtro" id="filtro-situacao" aria-label="Filtrar por situação"></select>
+            </div>
+
+            <p class="contagem" id="contagem"></p>
+
+            <div class="painel" style="padding:8px 10px">
+                <div class="tabela-wrap">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Equipamento</th>
+                                <th>Código</th>
+                                <th>Setor</th>
+                                <th>Responsável</th>
+                                <th>Situação</th>
+                                <th>Ações</th>
+                            </tr>
+                        </thead>
+                        <tbody id="tabela-corpo"></tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="js/dados.js"></script>
+    <script src="js/auth.js"></script>
+    <script src="js/layout.js"></script>
+    <script src="js/equipamentos.js"></script>
+</body>
+
+</html>

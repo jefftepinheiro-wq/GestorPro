@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Relatórios | GestorPro</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700&display=swap">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <aside class="sidebar" id="sidebar"></aside>
+
+    <main class="principal">
+        <header class="topo" id="topo"></header>
+
+        <section class="conteudo">
+            <div class="cabecalho-pagina"
+                style="display:flex;justify-content:space-between;align-items:flex-start;gap:16px;flex-wrap:wrap">
+                <div>
+                    <h1>Relatórios</h1>
+                    <p>Visão geral dos equipamentos, manutenções e solicitações.</p>
+                </div>
+                <button class="btn btn-primary sem-impressao" id="btn-imprimir"><i class="fa-solid fa-print"></i>
+                    Imprimir relatório</button>
+            </div>
+
+            <!-- Filtros -->
+            <div class="filtros-relatorio sem-impressao">
+                <div class="campo"><label for="f-de">Período: de</label><input type="date" id="f-de"></div>
+                <div class="campo"><label for="f-ate">até</label><input type="date" id="f-ate"></div>
+                <div class="campo"><label for="f-status">Situação da manutenção</label><select id="f-status"></select>
+                </div>
+                <button class="btn btn-ghost" id="btn-limpar-filtros">Limpar filtros</button>
+            </div>
+
+            <!-- Aparece só na impressão -->
+            <p class="cabecalho-impressao" id="cabecalho-impressao"></p>
+
+            <h2 class="secao-titulo">Equipamentos (situação atual)</h2>
+            <div class="grade-cards" id="cards-equipamentos"></div>
+
+            <h2 class="secao-titulo">Manutenções e solicitações no período</h2>
+            <div class="grade-cards" id="cards-manutencoes"></div>
+
+            <div class="grade-duas" style="margin-bottom:20px">
+                <div class="painel">
+                    <h2>Equipamentos com mais problemas</h2>
+                    <p class="legenda-titulo">Manutenções corretivas no período</p>
+                    <div id="top-problemas"></div>
+                </div>
+                <div class="painel">
+                    <h2>Solicitações realizadas</h2>
+                    <p class="legenda-titulo">Pedidos de funcionários no período</p>
+                    <ul class="lista-simples" id="resumo-solicitacoes"></ul>
+                </div>
+            </div>
+
+            <div class="painel">
+                <h2>Histórico de manutenções</h2>
+                <p class="legenda-titulo" id="legenda-historico"></p>
+                <div class="tabela-wrap">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Data</th>
+                                <th>Equipamento</th>
+                                <th>Tipo</th>
+                                <th>Descrição / Problema</th>
+                                <th>Responsável</th>
+                                <th>Status</th>
+                            </tr>
+                        </thead>
+                        <tbody id="historico"></tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="js/dados.js"></script>
+    <script src="js/auth.js"></script>
+    <script src="js/layout.js"></script>
+    <script src="js/relatorios.js"></script>
+</body>
+
+</html>
